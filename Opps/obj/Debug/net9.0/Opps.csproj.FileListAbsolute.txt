@@ -1,0 +1,14 @@
+C:\Users\saiav\OneDrive\Desktop\Wipro_Training\day4\opps\obj\Debug\net9.0\Opps.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\saiav\OneDrive\Desktop\Wipro_Training\day4\opps\obj\Debug\net9.0\Opps.AssemblyInfoInputs.cache
+C:\Users\saiav\OneDrive\Desktop\Wipro_Training\day4\opps\obj\Debug\net9.0\Opps.AssemblyInfo.cs
+C:\Users\saiav\OneDrive\Desktop\Wipro_Training\day4\opps\obj\Debug\net9.0\Opps.csproj.CoreCompileInputs.cache
+C:\Users\saiav\OneDrive\Desktop\Wipro_Training\day4\opps\bin\Debug\net9.0\Opps.exe
+C:\Users\saiav\OneDrive\Desktop\Wipro_Training\day4\opps\bin\Debug\net9.0\Opps.deps.json
+C:\Users\saiav\OneDrive\Desktop\Wipro_Training\day4\opps\bin\Debug\net9.0\Opps.runtimeconfig.json
+C:\Users\saiav\OneDrive\Desktop\Wipro_Training\day4\opps\bin\Debug\net9.0\Opps.dll
+C:\Users\saiav\OneDrive\Desktop\Wipro_Training\day4\opps\bin\Debug\net9.0\Opps.pdb
+C:\Users\saiav\OneDrive\Desktop\Wipro_Training\day4\opps\obj\Debug\net9.0\Opps.dll
+C:\Users\saiav\OneDrive\Desktop\Wipro_Training\day4\opps\obj\Debug\net9.0\refint\Opps.dll
+C:\Users\saiav\OneDrive\Desktop\Wipro_Training\day4\opps\obj\Debug\net9.0\Opps.pdb
+C:\Users\saiav\OneDrive\Desktop\Wipro_Training\day4\opps\obj\Debug\net9.0\Opps.genruntimeconfig.cache
+C:\Users\saiav\OneDrive\Desktop\Wipro_Training\day4\opps\obj\Debug\net9.0\ref\Opps.dll
